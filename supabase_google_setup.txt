@@ -1,0 +1,20 @@
+Supabase Google OAuth Setup Instructions
+
+1. Open your Supabase Dashboard:
+   https://supabase.com/dashboard/project/xoveahpmihflblunudrn
+
+2. Go to Authentication -> Providers -> Google
+
+3. Turn ON "Enable Sign in with Google"
+
+4. Paste this EXACT value into the "Client ID" box:
+   225852409968-en3b9g4k8gdqpsetclo2js1hh6h7l6nb.apps.googleusercontent.com
+
+5. IMPORTANT NOTE ABOUT CLIENT SECRET:
+   The value you just provided:
+   225852409968-en3b9g4k8gdqpsetclo2js1hh6h7l6nb.apps.googleusercontent.com
+   is actually NOT your Client Secret. That is your Client ID again.
+   Client Secrets start with "GOCSPX-" and look like a random password.
+   You must copy the correct Client Secret from the Google Cloud Console and paste it into the "Client Secret" box in Supabase.
+
+6. Click SAVE in Supabase!
